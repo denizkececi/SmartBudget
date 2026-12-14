@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+smartbudget.db
+.env
+venv/
+.venv/
