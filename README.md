@@ -70,15 +70,7 @@ Sonraki açılışlarda yalnızca 2. ve 4. adımlar yeterlidir.
 
 Kayıtlar proje klasöründe `smartbudget.db` adlı yerel bir SQLite dosyasında tutulur. Dosya ilk çalıştırmada otomatik oluşur ve GitHub'a yüklenmez.
 
-## Proje yapısı
 
-```
-SmartBudget/
-├── app.py            # Streamlit arayüzü
-├── database.py       # SQLite işlemleri
-├── requirements.txt  # Gerekli kütüphaneler
-└── README.md
-```
 
 ## Geliştirici
 
